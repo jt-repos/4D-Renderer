@@ -1,0 +1,72 @@
+// Each #kernel tells which function to compile; you can have many kernels
+#pragma kernel FindBoundingBox
+
+struct Position
+{
+    uint vertexIndex;
+    double position;
+};
+
+int dimension;
+int offset;
+int positionCount;
+int setupPhase;
+RWStructuredBuffer<double> positions;
+RWStructuredBuffer<Position> positionsMin;
+RWStructuredBuffer<Position> positionsMax;
+RWStructuredBuffer<double> results;
+
+uint GetPositionIndex(int vIndex)
+{ 
+    return (uint) (vIndex * 3 + dimension);
+}
+
+uint GetVertexIndex(int pIndex)
+{
+    return (uint) (pIndex - dimension) / 3;
+}
+
+[numthreads(64, 1, 1)] // Clamp thread group size
+void FindBoundingBox(uint3 id : SV_DispatchThreadID)
+{
+    for (uint tid = id.x; tid < (uint) positionCount; tid += (64 * 256))
+    {
+        //initialise positionsmin and positionsmax based on positions
+        if (setupPhase == 1)
+        {
+            positionsMin[tid].position = positionsMax[tid].position = positions[tid];
+            positionsMin[tid].vertexIndex = positionsMax[tid].vertexIndex = GetVertexIndex(tid);
+            GroupMemoryBarrierWithGroupSync();
+        }
+        else
+        {
+            if (GetPositionIndex(tid+offset) >= positionCount)
+                return; //out of bounds, keep p1 as p1    
+            if (tid % (offset * 2) == 0)
+            {
+                //int i1, i2;
+                uint i1 = GetPositionIndex(tid);
+                uint i2 = GetPositionIndex(tid + offset);
+        
+                Position p1 = positionsMin[i1];
+                Position p2 = positionsMin[i2];
+                if (p2.position < p1.position)
+                    positionsMin[i1] = p2;
+        
+                p1 = positionsMax[i1];
+                p2 = positionsMax[i2];
+                if (p2.position > p1.position)
+                    positionsMax[i1] = p2;
+        
+            }
+            GroupMemoryBarrierWithGroupSync();
+            if(tid == 0)
+            {
+                results[0] = positionsMin[dimension].position;
+                results[1] = positionsMax[dimension].position;
+                results[2] = (double) positionsMin[dimension].vertexIndex;
+                results[3] = (double) positionsMax[dimension].vertexIndex;
+            }
+        }
+    }
+}

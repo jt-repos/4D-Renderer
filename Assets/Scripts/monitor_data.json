@@ -1,0 +1,1246 @@
+﻿{
+    "date": "09/03/2026 15:18:53",
+    "notes": "",
+    "objects": [
+        {
+            "instanceId": -2052,
+            "startVertices": 5000,
+            "startEdges": 54413,
+            "hulls": [
+                {
+                    "frameNumber": 1,
+                    "vertexCount": 7044,
+                    "edgeCount": 14086,
+                    "totalTime": 80.4992,
+                    "initTime": 10.055200000000001,
+                    "updateTime": 32.6242,
+                    "loopCount": 1172
+                },
+                {
+                    "frameNumber": 2,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 38.0875,
+                    "initTime": 0.8420000000000001,
+                    "updateTime": 25.578400000000003,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 3,
+                    "vertexCount": 7152,
+                    "edgeCount": 14302,
+                    "totalTime": 38.579100000000007,
+                    "initTime": 0.7807000000000001,
+                    "updateTime": 25.8066,
+                    "loopCount": 1190
+                },
+                {
+                    "frameNumber": 4,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 36.301100000000008,
+                    "initTime": 1.1635,
+                    "updateTime": 23.8683,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 5,
+                    "vertexCount": 7206,
+                    "edgeCount": 14410,
+                    "totalTime": 35.713,
+                    "initTime": 0.7718,
+                    "updateTime": 23.654400000000004,
+                    "loopCount": 1199
+                },
+                {
+                    "frameNumber": 6,
+                    "vertexCount": 7284,
+                    "edgeCount": 14566,
+                    "totalTime": 36.4589,
+                    "initTime": 0.7957000000000001,
+                    "updateTime": 23.8613,
+                    "loopCount": 1212
+                },
+                {
+                    "frameNumber": 7,
+                    "vertexCount": 7380,
+                    "edgeCount": 14758,
+                    "totalTime": 35.4542,
+                    "initTime": 0.7823,
+                    "updateTime": 24.273500000000003,
+                    "loopCount": 1228
+                },
+                {
+                    "frameNumber": 8,
+                    "vertexCount": 7500,
+                    "edgeCount": 14998,
+                    "totalTime": 35.337,
+                    "initTime": 0.7787000000000001,
+                    "updateTime": 24.1046,
+                    "loopCount": 1248
+                },
+                {
+                    "frameNumber": 9,
+                    "vertexCount": 7800,
+                    "edgeCount": 15598,
+                    "totalTime": 37.3953,
+                    "initTime": 0.8912,
+                    "updateTime": 25.599400000000004,
+                    "loopCount": 1298
+                },
+                {
+                    "frameNumber": 10,
+                    "vertexCount": 8010,
+                    "edgeCount": 16018,
+                    "totalTime": 39.1578,
+                    "initTime": 0.8812000000000001,
+                    "updateTime": 27.4857,
+                    "loopCount": 1333
+                },
+                {
+                    "frameNumber": 11,
+                    "vertexCount": 8130,
+                    "edgeCount": 16258,
+                    "totalTime": 39.9667,
+                    "initTime": 0.9619000000000001,
+                    "updateTime": 26.753,
+                    "loopCount": 1353
+                },
+                {
+                    "frameNumber": 12,
+                    "vertexCount": 8730,
+                    "edgeCount": 17458,
+                    "totalTime": 40.540600000000008,
+                    "initTime": 0.9440000000000001,
+                    "updateTime": 28.150100000000003,
+                    "loopCount": 1453
+                },
+                {
+                    "frameNumber": 13,
+                    "vertexCount": 9180,
+                    "edgeCount": 18358,
+                    "totalTime": 45.291900000000008,
+                    "initTime": 0.9865,
+                    "updateTime": 30.465,
+                    "loopCount": 1528
+                },
+                {
+                    "frameNumber": 14,
+                    "vertexCount": 9204,
+                    "edgeCount": 18406,
+                    "totalTime": 42.9396,
+                    "initTime": 0.9972000000000001,
+                    "updateTime": 30.588700000000004,
+                    "loopCount": 1532
+                },
+                {
+                    "frameNumber": 15,
+                    "vertexCount": 9480,
+                    "edgeCount": 18958,
+                    "totalTime": 43.0826,
+                    "initTime": 1.0608,
+                    "updateTime": 30.6899,
+                    "loopCount": 1578
+                },
+                {
+                    "frameNumber": 16,
+                    "vertexCount": 9498,
+                    "edgeCount": 18994,
+                    "totalTime": 43.3536,
+                    "initTime": 1.0059,
+                    "updateTime": 31.2651,
+                    "loopCount": 1581
+                },
+                {
+                    "frameNumber": 17,
+                    "vertexCount": 9828,
+                    "edgeCount": 19654,
+                    "totalTime": 45.8983,
+                    "initTime": 1.1223,
+                    "updateTime": 33.261900000000007,
+                    "loopCount": 1636
+                },
+                {
+                    "frameNumber": 18,
+                    "vertexCount": 9906,
+                    "edgeCount": 19810,
+                    "totalTime": 51.785000000000007,
+                    "initTime": 1.2439,
+                    "updateTime": 37.9645,
+                    "loopCount": 1649
+                },
+                {
+                    "frameNumber": 19,
+                    "vertexCount": 10074,
+                    "edgeCount": 20146,
+                    "totalTime": 46.673500000000007,
+                    "initTime": 1.2267000000000002,
+                    "updateTime": 33.6761,
+                    "loopCount": 1677
+                },
+                {
+                    "frameNumber": 20,
+                    "vertexCount": 10296,
+                    "edgeCount": 20590,
+                    "totalTime": 49.1822,
+                    "initTime": 1.3084,
+                    "updateTime": 36.1004,
+                    "loopCount": 1714
+                },
+                {
+                    "frameNumber": 21,
+                    "vertexCount": 10332,
+                    "edgeCount": 20662,
+                    "totalTime": 49.1436,
+                    "initTime": 1.2824,
+                    "updateTime": 35.3847,
+                    "loopCount": 1720
+                },
+                {
+                    "frameNumber": 22,
+                    "vertexCount": 10398,
+                    "edgeCount": 20794,
+                    "totalTime": 50.0058,
+                    "initTime": 1.621,
+                    "updateTime": 35.7156,
+                    "loopCount": 1731
+                },
+                {
+                    "frameNumber": 23,
+                    "vertexCount": 9900,
+                    "edgeCount": 19798,
+                    "totalTime": 46.7128,
+                    "initTime": 1.4528,
+                    "updateTime": 33.5342,
+                    "loopCount": 1648
+                },
+                {
+                    "frameNumber": 24,
+                    "vertexCount": 9390,
+                    "edgeCount": 18778,
+                    "totalTime": 43.197300000000009,
+                    "initTime": 1.1043,
+                    "updateTime": 31.108600000000004,
+                    "loopCount": 1563
+                },
+                {
+                    "frameNumber": 25,
+                    "vertexCount": 8718,
+                    "edgeCount": 17434,
+                    "totalTime": 39.0384,
+                    "initTime": 0.9861000000000001,
+                    "updateTime": 27.3962,
+                    "loopCount": 1451
+                },
+                {
+                    "frameNumber": 26,
+                    "vertexCount": 7704,
+                    "edgeCount": 15406,
+                    "totalTime": 34.8722,
+                    "initTime": 0.8679,
+                    "updateTime": 23.896,
+                    "loopCount": 1282
+                },
+                {
+                    "frameNumber": 27,
+                    "vertexCount": 6708,
+                    "edgeCount": 13414,
+                    "totalTime": 30.0091,
+                    "initTime": 0.7513000000000001,
+                    "updateTime": 20.0151,
+                    "loopCount": 1116
+                },
+                {
+                    "frameNumber": 28,
+                    "vertexCount": 5916,
+                    "edgeCount": 11830,
+                    "totalTime": 27.6541,
+                    "initTime": 0.6026,
+                    "updateTime": 17.1291,
+                    "loopCount": 984
+                },
+                {
+                    "frameNumber": 29,
+                    "vertexCount": 4740,
+                    "edgeCount": 9478,
+                    "totalTime": 21.472,
+                    "initTime": 0.45830000000000006,
+                    "updateTime": 12.579,
+                    "loopCount": 788
+                },
+                {
+                    "frameNumber": 30,
+                    "vertexCount": 3990,
+                    "edgeCount": 7978,
+                    "totalTime": 17.9718,
+                    "initTime": 0.3805,
+                    "updateTime": 10.0874,
+                    "loopCount": 663
+                },
+                {
+                    "frameNumber": 31,
+                    "vertexCount": 3354,
+                    "edgeCount": 6706,
+                    "totalTime": 21.132,
+                    "initTime": 0.4708,
+                    "updateTime": 11.7169,
+                    "loopCount": 557
+                },
+                {
+                    "frameNumber": 32,
+                    "vertexCount": 3990,
+                    "edgeCount": 7978,
+                    "totalTime": 18.820600000000004,
+                    "initTime": 0.38780000000000006,
+                    "updateTime": 10.2542,
+                    "loopCount": 663
+                },
+                {
+                    "frameNumber": 33,
+                    "vertexCount": 4740,
+                    "edgeCount": 9478,
+                    "totalTime": 21.3783,
+                    "initTime": 0.4766,
+                    "updateTime": 12.956700000000002,
+                    "loopCount": 788
+                },
+                {
+                    "frameNumber": 34,
+                    "vertexCount": 5916,
+                    "edgeCount": 11830,
+                    "totalTime": 27.1096,
+                    "initTime": 0.5825,
+                    "updateTime": 17.6243,
+                    "loopCount": 984
+                },
+                {
+                    "frameNumber": 35,
+                    "vertexCount": 6708,
+                    "edgeCount": 13414,
+                    "totalTime": 31.078400000000003,
+                    "initTime": 0.7972,
+                    "updateTime": 20.8164,
+                    "loopCount": 1116
+                },
+                {
+                    "frameNumber": 36,
+                    "vertexCount": 7704,
+                    "edgeCount": 15406,
+                    "totalTime": 35.8682,
+                    "initTime": 0.8991,
+                    "updateTime": 24.8203,
+                    "loopCount": 1282
+                },
+                {
+                    "frameNumber": 37,
+                    "vertexCount": 8718,
+                    "edgeCount": 17434,
+                    "totalTime": 39.9594,
+                    "initTime": 1.0070000000000002,
+                    "updateTime": 27.877200000000003,
+                    "loopCount": 1451
+                },
+                {
+                    "frameNumber": 38,
+                    "vertexCount": 9390,
+                    "edgeCount": 18778,
+                    "totalTime": 44.489000000000007,
+                    "initTime": 1.1772,
+                    "updateTime": 31.002200000000003,
+                    "loopCount": 1563
+                },
+                {
+                    "frameNumber": 39,
+                    "vertexCount": 9900,
+                    "edgeCount": 19798,
+                    "totalTime": 45.9919,
+                    "initTime": 1.221,
+                    "updateTime": 33.107800000000008,
+                    "loopCount": 1648
+                },
+                {
+                    "frameNumber": 40,
+                    "vertexCount": 10398,
+                    "edgeCount": 20794,
+                    "totalTime": 53.021,
+                    "initTime": 1.4138000000000002,
+                    "updateTime": 39.276,
+                    "loopCount": 1731
+                },
+                {
+                    "frameNumber": 41,
+                    "vertexCount": 10326,
+                    "edgeCount": 20650,
+                    "totalTime": 48.734300000000008,
+                    "initTime": 1.2815,
+                    "updateTime": 35.545500000000007,
+                    "loopCount": 1719
+                },
+                {
+                    "frameNumber": 42,
+                    "vertexCount": 10296,
+                    "edgeCount": 20590,
+                    "totalTime": 45.159,
+                    "initTime": 1.2316,
+                    "updateTime": 32.0645,
+                    "loopCount": 1714
+                },
+                {
+                    "frameNumber": 43,
+                    "vertexCount": 10074,
+                    "edgeCount": 20146,
+                    "totalTime": 48.0019,
+                    "initTime": 1.1563,
+                    "updateTime": 31.4966,
+                    "loopCount": 1677
+                },
+                {
+                    "frameNumber": 44,
+                    "vertexCount": 9906,
+                    "edgeCount": 19810,
+                    "totalTime": 43.394400000000008,
+                    "initTime": 1.093,
+                    "updateTime": 30.2996,
+                    "loopCount": 1649
+                },
+                {
+                    "frameNumber": 45,
+                    "vertexCount": 9828,
+                    "edgeCount": 19654,
+                    "totalTime": 63.966100000000007,
+                    "initTime": 1.7702,
+                    "updateTime": 44.0638,
+                    "loopCount": 1636
+                },
+                {
+                    "frameNumber": 46,
+                    "vertexCount": 9498,
+                    "edgeCount": 18994,
+                    "totalTime": 36.3066,
+                    "initTime": 0.8484,
+                    "updateTime": 25.7365,
+                    "loopCount": 1581
+                },
+                {
+                    "frameNumber": 47,
+                    "vertexCount": 9480,
+                    "edgeCount": 18958,
+                    "totalTime": 39.8881,
+                    "initTime": 0.8715,
+                    "updateTime": 28.803800000000004,
+                    "loopCount": 1578
+                },
+                {
+                    "frameNumber": 48,
+                    "vertexCount": 9204,
+                    "edgeCount": 18406,
+                    "totalTime": 35.6267,
+                    "initTime": 0.8122,
+                    "updateTime": 24.481,
+                    "loopCount": 1532
+                },
+                {
+                    "frameNumber": 49,
+                    "vertexCount": 9180,
+                    "edgeCount": 18358,
+                    "totalTime": 36.6711,
+                    "initTime": 0.7797000000000001,
+                    "updateTime": 25.331300000000004,
+                    "loopCount": 1528
+                },
+                {
+                    "frameNumber": 50,
+                    "vertexCount": 8730,
+                    "edgeCount": 17458,
+                    "totalTime": 36.2329,
+                    "initTime": 0.8181,
+                    "updateTime": 24.1761,
+                    "loopCount": 1453
+                },
+                {
+                    "frameNumber": 51,
+                    "vertexCount": 8130,
+                    "edgeCount": 16258,
+                    "totalTime": 35.6939,
+                    "initTime": 0.7834,
+                    "updateTime": 23.803800000000004,
+                    "loopCount": 1353
+                },
+                {
+                    "frameNumber": 52,
+                    "vertexCount": 8010,
+                    "edgeCount": 16018,
+                    "totalTime": 33.6729,
+                    "initTime": 0.7713,
+                    "updateTime": 22.8172,
+                    "loopCount": 1333
+                },
+                {
+                    "frameNumber": 53,
+                    "vertexCount": 7800,
+                    "edgeCount": 15598,
+                    "totalTime": 33.1032,
+                    "initTime": 1.0043,
+                    "updateTime": 22.093400000000004,
+                    "loopCount": 1298
+                },
+                {
+                    "frameNumber": 54,
+                    "vertexCount": 7500,
+                    "edgeCount": 14998,
+                    "totalTime": 30.5866,
+                    "initTime": 0.6759000000000001,
+                    "updateTime": 20.742800000000004,
+                    "loopCount": 1248
+                },
+                {
+                    "frameNumber": 55,
+                    "vertexCount": 7380,
+                    "edgeCount": 14758,
+                    "totalTime": 34.2091,
+                    "initTime": 0.6885,
+                    "updateTime": 24.6214,
+                    "loopCount": 1228
+                },
+                {
+                    "frameNumber": 56,
+                    "vertexCount": 7284,
+                    "edgeCount": 14566,
+                    "totalTime": 31.4278,
+                    "initTime": 0.6666000000000001,
+                    "updateTime": 19.9434,
+                    "loopCount": 1212
+                },
+                {
+                    "frameNumber": 57,
+                    "vertexCount": 7206,
+                    "edgeCount": 14410,
+                    "totalTime": 29.352,
+                    "initTime": 0.6084,
+                    "updateTime": 19.6036,
+                    "loopCount": 1199
+                },
+                {
+                    "frameNumber": 58,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 29.360200000000004,
+                    "initTime": 0.6366,
+                    "updateTime": 19.5349,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 59,
+                    "vertexCount": 7152,
+                    "edgeCount": 14302,
+                    "totalTime": 30.1718,
+                    "initTime": 0.6506000000000001,
+                    "updateTime": 20.3259,
+                    "loopCount": 1190
+                },
+                {
+                    "frameNumber": 60,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 29.8988,
+                    "initTime": 0.6539,
+                    "updateTime": 20.3936,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 61,
+                    "vertexCount": 7044,
+                    "edgeCount": 14086,
+                    "totalTime": 30.263,
+                    "initTime": 0.6482,
+                    "updateTime": 20.0213,
+                    "loopCount": 1172
+                },
+                {
+                    "frameNumber": 62,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 30.7682,
+                    "initTime": 0.6555000000000001,
+                    "updateTime": 20.825,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 63,
+                    "vertexCount": 7152,
+                    "edgeCount": 14302,
+                    "totalTime": 31.6769,
+                    "initTime": 0.6688000000000001,
+                    "updateTime": 21.1186,
+                    "loopCount": 1190
+                },
+                {
+                    "frameNumber": 64,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 30.718700000000003,
+                    "initTime": 0.6621,
+                    "updateTime": 20.579900000000003,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 65,
+                    "vertexCount": 7206,
+                    "edgeCount": 14410,
+                    "totalTime": 30.2286,
+                    "initTime": 0.7049000000000001,
+                    "updateTime": 20.3438,
+                    "loopCount": 1199
+                },
+                {
+                    "frameNumber": 66,
+                    "vertexCount": 7284,
+                    "edgeCount": 14566,
+                    "totalTime": 31.1752,
+                    "initTime": 0.6559,
+                    "updateTime": 20.915300000000003,
+                    "loopCount": 1212
+                },
+                {
+                    "frameNumber": 67,
+                    "vertexCount": 7380,
+                    "edgeCount": 14758,
+                    "totalTime": 34.4465,
+                    "initTime": 0.7149,
+                    "updateTime": 23.2617,
+                    "loopCount": 1228
+                },
+                {
+                    "frameNumber": 68,
+                    "vertexCount": 7500,
+                    "edgeCount": 14998,
+                    "totalTime": 31.9465,
+                    "initTime": 0.739,
+                    "updateTime": 21.4737,
+                    "loopCount": 1248
+                },
+                {
+                    "frameNumber": 69,
+                    "vertexCount": 7800,
+                    "edgeCount": 15598,
+                    "totalTime": 35.8171,
+                    "initTime": 0.7786000000000001,
+                    "updateTime": 23.1705,
+                    "loopCount": 1298
+                },
+                {
+                    "frameNumber": 70,
+                    "vertexCount": 8010,
+                    "edgeCount": 16018,
+                    "totalTime": 34.9104,
+                    "initTime": 0.8074,
+                    "updateTime": 24.1688,
+                    "loopCount": 1333
+                },
+                {
+                    "frameNumber": 71,
+                    "vertexCount": 8130,
+                    "edgeCount": 16258,
+                    "totalTime": 34.764700000000008,
+                    "initTime": 0.8246,
+                    "updateTime": 24.1932,
+                    "loopCount": 1353
+                },
+                {
+                    "frameNumber": 72,
+                    "vertexCount": 8730,
+                    "edgeCount": 17458,
+                    "totalTime": 38.6699,
+                    "initTime": 0.9033,
+                    "updateTime": 27.9874,
+                    "loopCount": 1453
+                },
+                {
+                    "frameNumber": 73,
+                    "vertexCount": 9180,
+                    "edgeCount": 18358,
+                    "totalTime": 40.215,
+                    "initTime": 0.9354,
+                    "updateTime": 28.269000000000003,
+                    "loopCount": 1528
+                },
+                {
+                    "frameNumber": 74,
+                    "vertexCount": 9204,
+                    "edgeCount": 18406,
+                    "totalTime": 40.274300000000007,
+                    "initTime": 0.9750000000000001,
+                    "updateTime": 28.6476,
+                    "loopCount": 1532
+                },
+                {
+                    "frameNumber": 75,
+                    "vertexCount": 9480,
+                    "edgeCount": 18958,
+                    "totalTime": 44.040400000000008,
+                    "initTime": 0.9754,
+                    "updateTime": 32.0768,
+                    "loopCount": 1578
+                },
+                {
+                    "frameNumber": 76,
+                    "vertexCount": 9498,
+                    "edgeCount": 18994,
+                    "totalTime": 43.9003,
+                    "initTime": 1.0398,
+                    "updateTime": 30.075200000000004,
+                    "loopCount": 1581
+                },
+                {
+                    "frameNumber": 77,
+                    "vertexCount": 9828,
+                    "edgeCount": 19654,
+                    "totalTime": 42.4863,
+                    "initTime": 1.0270000000000002,
+                    "updateTime": 30.5809,
+                    "loopCount": 1636
+                },
+                {
+                    "frameNumber": 78,
+                    "vertexCount": 9906,
+                    "edgeCount": 19810,
+                    "totalTime": 44.7351,
+                    "initTime": 1.1923000000000002,
+                    "updateTime": 32.101,
+                    "loopCount": 1649
+                },
+                {
+                    "frameNumber": 79,
+                    "vertexCount": 10074,
+                    "edgeCount": 20146,
+                    "totalTime": 46.1325,
+                    "initTime": 1.1624,
+                    "updateTime": 33.5686,
+                    "loopCount": 1677
+                },
+                {
+                    "frameNumber": 80,
+                    "vertexCount": 10296,
+                    "edgeCount": 20590,
+                    "totalTime": 48.858900000000009,
+                    "initTime": 1.2727000000000002,
+                    "updateTime": 35.2367,
+                    "loopCount": 1714
+                },
+                {
+                    "frameNumber": 81,
+                    "vertexCount": 10332,
+                    "edgeCount": 20662,
+                    "totalTime": 48.4138,
+                    "initTime": 1.2828000000000002,
+                    "updateTime": 35.1999,
+                    "loopCount": 1720
+                },
+                {
+                    "frameNumber": 82,
+                    "vertexCount": 10398,
+                    "edgeCount": 20794,
+                    "totalTime": 48.063500000000008,
+                    "initTime": 1.3135000000000002,
+                    "updateTime": 34.8742,
+                    "loopCount": 1731
+                },
+                {
+                    "frameNumber": 83,
+                    "vertexCount": 9900,
+                    "edgeCount": 19798,
+                    "totalTime": 49.743300000000008,
+                    "initTime": 1.2564,
+                    "updateTime": 35.4459,
+                    "loopCount": 1648
+                },
+                {
+                    "frameNumber": 84,
+                    "vertexCount": 9390,
+                    "edgeCount": 18778,
+                    "totalTime": 44.4694,
+                    "initTime": 1.2023000000000002,
+                    "updateTime": 30.6395,
+                    "loopCount": 1563
+                },
+                {
+                    "frameNumber": 85,
+                    "vertexCount": 8718,
+                    "edgeCount": 17434,
+                    "totalTime": 39.1528,
+                    "initTime": 1.0393000000000002,
+                    "updateTime": 27.1657,
+                    "loopCount": 1451
+                },
+                {
+                    "frameNumber": 86,
+                    "vertexCount": 7704,
+                    "edgeCount": 15406,
+                    "totalTime": 35.3418,
+                    "initTime": 0.9105000000000001,
+                    "updateTime": 23.7189,
+                    "loopCount": 1282
+                },
+                {
+                    "frameNumber": 87,
+                    "vertexCount": 6708,
+                    "edgeCount": 13414,
+                    "totalTime": 31.398600000000003,
+                    "initTime": 0.7028,
+                    "updateTime": 21.1573,
+                    "loopCount": 1116
+                },
+                {
+                    "frameNumber": 88,
+                    "vertexCount": 5916,
+                    "edgeCount": 11830,
+                    "totalTime": 26.432100000000003,
+                    "initTime": 0.5956,
+                    "updateTime": 16.962,
+                    "loopCount": 984
+                },
+                {
+                    "frameNumber": 89,
+                    "vertexCount": 4740,
+                    "edgeCount": 9478,
+                    "totalTime": 23.0421,
+                    "initTime": 0.46830000000000007,
+                    "updateTime": 13.84,
+                    "loopCount": 788
+                },
+                {
+                    "frameNumber": 90,
+                    "vertexCount": 3990,
+                    "edgeCount": 7978,
+                    "totalTime": 17.5398,
+                    "initTime": 0.3805,
+                    "updateTime": 10.0732,
+                    "loopCount": 663
+                },
+                {
+                    "frameNumber": 91,
+                    "vertexCount": 3354,
+                    "edgeCount": 6706,
+                    "totalTime": 15.955200000000002,
+                    "initTime": 0.3854,
+                    "updateTime": 8.1815,
+                    "loopCount": 557
+                },
+                {
+                    "frameNumber": 92,
+                    "vertexCount": 3990,
+                    "edgeCount": 7978,
+                    "totalTime": 19.0192,
+                    "initTime": 0.3869,
+                    "updateTime": 10.2262,
+                    "loopCount": 663
+                },
+                {
+                    "frameNumber": 93,
+                    "vertexCount": 4740,
+                    "edgeCount": 9478,
+                    "totalTime": 28.8608,
+                    "initTime": 0.4777,
+                    "updateTime": 16.3409,
+                    "loopCount": 788
+                },
+                {
+                    "frameNumber": 94,
+                    "vertexCount": 5916,
+                    "edgeCount": 11830,
+                    "totalTime": 28.1918,
+                    "initTime": 0.6512,
+                    "updateTime": 17.909100000000004,
+                    "loopCount": 984
+                },
+                {
+                    "frameNumber": 95,
+                    "vertexCount": 6708,
+                    "edgeCount": 13414,
+                    "totalTime": 59.0504,
+                    "initTime": 1.2695,
+                    "updateTime": 41.529,
+                    "loopCount": 1116
+                },
+                {
+                    "frameNumber": 96,
+                    "vertexCount": 7704,
+                    "edgeCount": 15406,
+                    "totalTime": 36.2719,
+                    "initTime": 1.2061,
+                    "updateTime": 24.2402,
+                    "loopCount": 1282
+                },
+                {
+                    "frameNumber": 97,
+                    "vertexCount": 8718,
+                    "edgeCount": 17434,
+                    "totalTime": 41.654900000000008,
+                    "initTime": 1.0555,
+                    "updateTime": 29.2707,
+                    "loopCount": 1451
+                },
+                {
+                    "frameNumber": 98,
+                    "vertexCount": 9390,
+                    "edgeCount": 18778,
+                    "totalTime": 49.097100000000008,
+                    "initTime": 1.1999,
+                    "updateTime": 36.0113,
+                    "loopCount": 1563
+                },
+                {
+                    "frameNumber": 99,
+                    "vertexCount": 9900,
+                    "edgeCount": 19798,
+                    "totalTime": 46.5758,
+                    "initTime": 1.3146,
+                    "updateTime": 33.5051,
+                    "loopCount": 1648
+                },
+                {
+                    "frameNumber": 100,
+                    "vertexCount": 10398,
+                    "edgeCount": 20794,
+                    "totalTime": 48.9499,
+                    "initTime": 1.3505,
+                    "updateTime": 35.27,
+                    "loopCount": 1731
+                },
+                {
+                    "frameNumber": 101,
+                    "vertexCount": 10332,
+                    "edgeCount": 20662,
+                    "totalTime": 51.983900000000009,
+                    "initTime": 2.0615,
+                    "updateTime": 37.5244,
+                    "loopCount": 1720
+                },
+                {
+                    "frameNumber": 102,
+                    "vertexCount": 10296,
+                    "edgeCount": 20590,
+                    "totalTime": 50.318400000000007,
+                    "initTime": 1.2192,
+                    "updateTime": 37.167500000000007,
+                    "loopCount": 1714
+                },
+                {
+                    "frameNumber": 103,
+                    "vertexCount": 10074,
+                    "edgeCount": 20146,
+                    "totalTime": 47.0289,
+                    "initTime": 1.2223000000000002,
+                    "updateTime": 34.1405,
+                    "loopCount": 1677
+                },
+                {
+                    "frameNumber": 104,
+                    "vertexCount": 9906,
+                    "edgeCount": 19810,
+                    "totalTime": 47.2396,
+                    "initTime": 1.1683000000000002,
+                    "updateTime": 32.5385,
+                    "loopCount": 1649
+                },
+                {
+                    "frameNumber": 105,
+                    "vertexCount": 9828,
+                    "edgeCount": 19654,
+                    "totalTime": 44.7336,
+                    "initTime": 1.1171,
+                    "updateTime": 32.1622,
+                    "loopCount": 1636
+                },
+                {
+                    "frameNumber": 106,
+                    "vertexCount": 9498,
+                    "edgeCount": 18994,
+                    "totalTime": 43.3832,
+                    "initTime": 1.0285,
+                    "updateTime": 30.0976,
+                    "loopCount": 1581
+                },
+                {
+                    "frameNumber": 107,
+                    "vertexCount": 9480,
+                    "edgeCount": 18958,
+                    "totalTime": 42.124700000000007,
+                    "initTime": 1.0105,
+                    "updateTime": 29.869100000000004,
+                    "loopCount": 1578
+                },
+                {
+                    "frameNumber": 108,
+                    "vertexCount": 9204,
+                    "edgeCount": 18406,
+                    "totalTime": 39.9617,
+                    "initTime": 0.9648,
+                    "updateTime": 28.4383,
+                    "loopCount": 1532
+                },
+                {
+                    "frameNumber": 109,
+                    "vertexCount": 9180,
+                    "edgeCount": 18358,
+                    "totalTime": 39.928000000000007,
+                    "initTime": 0.9224,
+                    "updateTime": 28.5802,
+                    "loopCount": 1528
+                },
+                {
+                    "frameNumber": 110,
+                    "vertexCount": 8730,
+                    "edgeCount": 17458,
+                    "totalTime": 40.725,
+                    "initTime": 0.8916000000000001,
+                    "updateTime": 27.9385,
+                    "loopCount": 1453
+                },
+                {
+                    "frameNumber": 111,
+                    "vertexCount": 8130,
+                    "edgeCount": 16258,
+                    "totalTime": 36.9831,
+                    "initTime": 0.8331000000000001,
+                    "updateTime": 25.8835,
+                    "loopCount": 1353
+                },
+                {
+                    "frameNumber": 112,
+                    "vertexCount": 8010,
+                    "edgeCount": 16018,
+                    "totalTime": 35.7273,
+                    "initTime": 0.8139000000000001,
+                    "updateTime": 24.1507,
+                    "loopCount": 1333
+                },
+                {
+                    "frameNumber": 113,
+                    "vertexCount": 7800,
+                    "edgeCount": 15598,
+                    "totalTime": 33.3692,
+                    "initTime": 0.7038,
+                    "updateTime": 22.841900000000004,
+                    "loopCount": 1298
+                },
+                {
+                    "frameNumber": 114,
+                    "vertexCount": 7500,
+                    "edgeCount": 14998,
+                    "totalTime": 33.845600000000008,
+                    "initTime": 0.7048,
+                    "updateTime": 23.5559,
+                    "loopCount": 1248
+                },
+                {
+                    "frameNumber": 115,
+                    "vertexCount": 7380,
+                    "edgeCount": 14758,
+                    "totalTime": 31.628200000000004,
+                    "initTime": 0.7217,
+                    "updateTime": 21.328100000000004,
+                    "loopCount": 1228
+                },
+                {
+                    "frameNumber": 116,
+                    "vertexCount": 7284,
+                    "edgeCount": 14566,
+                    "totalTime": 30.648400000000004,
+                    "initTime": 0.6868000000000001,
+                    "updateTime": 20.5855,
+                    "loopCount": 1212
+                },
+                {
+                    "frameNumber": 117,
+                    "vertexCount": 7206,
+                    "edgeCount": 14410,
+                    "totalTime": 33.4204,
+                    "initTime": 0.675,
+                    "updateTime": 21.072000000000004,
+                    "loopCount": 1199
+                },
+                {
+                    "frameNumber": 118,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 29.908800000000004,
+                    "initTime": 0.6599,
+                    "updateTime": 20.1443,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 119,
+                    "vertexCount": 7152,
+                    "edgeCount": 14302,
+                    "totalTime": 30.9818,
+                    "initTime": 0.6537000000000001,
+                    "updateTime": 20.5775,
+                    "loopCount": 1190
+                },
+                {
+                    "frameNumber": 120,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 30.3531,
+                    "initTime": 0.6483,
+                    "updateTime": 20.4781,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 121,
+                    "vertexCount": 7044,
+                    "edgeCount": 14086,
+                    "totalTime": 32.448,
+                    "initTime": 0.6729,
+                    "updateTime": 21.730600000000004,
+                    "loopCount": 1172
+                },
+                {
+                    "frameNumber": 122,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 32.168,
+                    "initTime": 0.6464000000000001,
+                    "updateTime": 21.705000000000003,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 123,
+                    "vertexCount": 7152,
+                    "edgeCount": 14302,
+                    "totalTime": 29.909200000000003,
+                    "initTime": 0.6708000000000001,
+                    "updateTime": 20.1459,
+                    "loopCount": 1190
+                },
+                {
+                    "frameNumber": 124,
+                    "vertexCount": 7230,
+                    "edgeCount": 14458,
+                    "totalTime": 30.1243,
+                    "initTime": 0.6777000000000001,
+                    "updateTime": 20.239900000000003,
+                    "loopCount": 1203
+                },
+                {
+                    "frameNumber": 125,
+                    "vertexCount": 7206,
+                    "edgeCount": 14410,
+                    "totalTime": 30.1152,
+                    "initTime": 0.6159,
+                    "updateTime": 20.1998,
+                    "loopCount": 1199
+                },
+                {
+                    "frameNumber": 126,
+                    "vertexCount": 7284,
+                    "edgeCount": 14566,
+                    "totalTime": 30.756300000000004,
+                    "initTime": 0.7311000000000001,
+                    "updateTime": 20.7036,
+                    "loopCount": 1212
+                },
+                {
+                    "frameNumber": 127,
+                    "vertexCount": 7380,
+                    "edgeCount": 14758,
+                    "totalTime": 31.3687,
+                    "initTime": 0.7247,
+                    "updateTime": 20.857300000000003,
+                    "loopCount": 1228
+                },
+                {
+                    "frameNumber": 128,
+                    "vertexCount": 7500,
+                    "edgeCount": 14998,
+                    "totalTime": 32.2112,
+                    "initTime": 0.7248,
+                    "updateTime": 21.6306,
+                    "loopCount": 1248
+                },
+                {
+                    "frameNumber": 129,
+                    "vertexCount": 7800,
+                    "edgeCount": 15598,
+                    "totalTime": 34.133700000000008,
+                    "initTime": 0.7267,
+                    "updateTime": 23.9276,
+                    "loopCount": 1298
+                },
+                {
+                    "frameNumber": 130,
+                    "vertexCount": 8010,
+                    "edgeCount": 16018,
+                    "totalTime": 35.1032,
+                    "initTime": 0.7505000000000001,
+                    "updateTime": 24.2636,
+                    "loopCount": 1333
+                },
+                {
+                    "frameNumber": 131,
+                    "vertexCount": 8130,
+                    "edgeCount": 16258,
+                    "totalTime": 37.1104,
+                    "initTime": 0.8366,
+                    "updateTime": 24.6259,
+                    "loopCount": 1353
+                },
+                {
+                    "frameNumber": 132,
+                    "vertexCount": 8730,
+                    "edgeCount": 17458,
+                    "totalTime": 37.695100000000007,
+                    "initTime": 0.8662000000000001,
+                    "updateTime": 26.2905,
+                    "loopCount": 1453
+                },
+                {
+                    "frameNumber": 133,
+                    "vertexCount": 9180,
+                    "edgeCount": 18358,
+                    "totalTime": 42.176700000000007,
+                    "initTime": 0.9349000000000001,
+                    "updateTime": 30.3276,
+                    "loopCount": 1528
+                },
+                {
+                    "frameNumber": 134,
+                    "vertexCount": 9204,
+                    "edgeCount": 18406,
+                    "totalTime": 39.915800000000007,
+                    "initTime": 0.9585,
+                    "updateTime": 28.2913,
+                    "loopCount": 1532
+                },
+                {
+                    "frameNumber": 135,
+                    "vertexCount": 9480,
+                    "edgeCount": 18958,
+                    "totalTime": 41.783500000000007,
+                    "initTime": 1.0045,
+                    "updateTime": 29.9781,
+                    "loopCount": 1578
+                },
+                {
+                    "frameNumber": 136,
+                    "vertexCount": 9498,
+                    "edgeCount": 18994,
+                    "totalTime": 44.886500000000008,
+                    "initTime": 1.0185,
+                    "updateTime": 31.7267,
+                    "loopCount": 1581
+                },
+                {
+                    "frameNumber": 137,
+                    "vertexCount": 9828,
+                    "edgeCount": 19654,
+                    "totalTime": 45.8305,
+                    "initTime": 1.1278000000000002,
+                    "updateTime": 32.2703,
+                    "loopCount": 1636
+                }
+            ]
+        }
+    ]
+}
